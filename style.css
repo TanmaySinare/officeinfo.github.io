@@ -1,0 +1,68 @@
+.ff{
+  background: linear-gradient(300deg, #f7f2f200, #c56221db,antiquewhite);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+  box-shadow:10px 10px 40px 0 rgba(50, 30, 11, 0.581), 10px 3px 10px 0 rgba(0, 0, 0, 0) ;
+    
+}
+.gradient-background {
+  background-color: white;
+  }
+ 
+   
+.hed{
+    border: solid;
+   
+   
+    background: linear-gradient(300deg, #f7f2f200, #c56221db,antiquewhite);
+    background-size: 180% 180%;
+    animation: gradient-animation 18s ease infinite;
+    box-shadow:10px 10px 40px 0 rgba(50, 30, 11, 0.581), 10px 3px 10px 0 rgba(0, 0, 0, 0) ;
+    
+}
+.ats{
+    background-color: antiquewhite;
+}
+.gg{
+  border-radius: 10%;
+  border: inset 3px black;
+ 
+  box-shadow: 10px 10px 40px 0 rgba(141, 75, 14, 0.892), 10px 3px 10px 0 rgba(0, 0, 0, 0);
+    
+    
+    
+}
+.bki{
+  background-image: url('./media/manageamerica_cover.jpg');
+  opacity: 0.5;
+}
+.noop{
+  opacity:1 ;
+}
+.ggg{
+  border-radius: 10%;
+  border: inset 3px black;
+ 
+  box-shadow: 10px 10px 60px 0 rgba(52, 36, 21, 0.493), 10px 3px 10px 0 rgba(0, 0, 0, 0);
+
+}
+.cc{
+  border: outset 3px black;
+  box-shadow: 10px 10px 60px 0 rgba(52, 36, 21, 0.493), 10px 3px 10px 0 rgba(0, 0, 0, 0);
+}
+.dd{
+  box-shadow:10px 10px 40px 0 rgba(50, 30, 11, 0.581), 10px 3px 10px 0 rgba(0, 0, 0, 0) ;
+background-color: rgba(240, 144, 54, 0.841);
+}
+.card-body > h4{
+  padding-right: 25%;
+}
+.card-body > h6{
+  padding-right: 32%;
+}
+.cardd :hover{
+  box-shadow: 1px 1px 10px black;
+}
+.hw :hover {
+  box-shadow: 1px 1px 10px black;
+}
